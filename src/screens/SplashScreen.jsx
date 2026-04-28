@@ -18,7 +18,7 @@ export default function SplashScreen({ navigation }) {
 
       <TouchableOpacity 
         style={styles.button}
-        onPress={() => alert('Entrando...')}
+        onPress={() => navigation.navigate("Cadastro")}
       >
         <Text style={styles.buttonText}>Acessar</Text>
       </TouchableOpacity>
@@ -70,5 +70,3 @@ const styles = StyleSheet.create({
     fontWeight: 'bold',
   },
 });
-
-1
