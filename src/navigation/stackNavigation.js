@@ -2,6 +2,7 @@ import { createNativeStackNavigator } from "@react-navigation/native-stack";
 import SplashScreen from "../screens/SplashScreen";
 import TabNavigation from "./tabNavigation";
 import RegisterScreen from "../screens/RegisterScreen"
+import LoginScreen from '../screens/LoginScreen';
  
 const Stack = createNativeStackNavigator();
 
@@ -12,6 +13,10 @@ export default function StackNavigation() {
       name="Splash"
       component={SplashScreen}
       options={{headerShown:false}}/>
+
+    <Stack.Screen
+    name="Login"
+    component={LoginScreen}/>
 
     <Stack.Screen
       name="Cadastro"
