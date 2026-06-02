@@ -16,15 +16,15 @@ export default function StackNavigation() {
 
     <Stack.Screen
     name="Login"
-    component={LoginScreen}/>
-
+    component={LoginScreen}
+options={{headerShown:false}}/>
     <Stack.Screen
       name="Cadastro"
       component={RegisterScreen}
       options={{headerShown: false}}/>
 
       <Stack.Screen
-      name="tabs"
+      name="Tabs"
       component={TabNavigation}
       options={{headerShown: false}}/>
     </Stack.Navigator>

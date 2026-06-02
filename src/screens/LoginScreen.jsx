@@ -3,16 +3,20 @@ import { View, Text, TextInput, TouchableOpacity, StyleSheet } from 'react-nativ
 export default function LoginScreen({navigation}) {
   return (
     <View style={styles.container}>
-      <Text style={styles.titulo}>Entre em sua conta</Text>
+      <Text style={styles.title}>Entre em sua conta</Text>
+
+        <Text style={styles.label}>E-mail</Text>
 
       <TextInput
         style={styles.input}
-        placeholder="Email"
+        placeholder="Digite seu Email"
       />
 
+        <Text style={styles.label}>Senha</Text>
+
       <TextInput
         style={styles.input}
-        placeholder="Senha"
+        placeholder="Digite sua Senha"
         secureTextEntry
       />
 
